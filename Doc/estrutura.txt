@@ -1,0 +1,58 @@
+.
+|-- MeteorologicalHub.API
+|   |-- Controllers
+|   |   |-- HealthController.cs
+|   |   `-- InterpolatedRecordsController.cs
+|   |-- Extensions
+|   |-- MeteorologicalHub.API.csproj
+|   |-- MeteorologicalHub.API.csproj.user
+|   |-- MeteorologicalHub.API.http
+|   |-- Middleware
+|   |-- Program.cs
+|   |-- Properties
+|   |   `-- launchSettings.json
+|   |-- appsettings.Development.json
+|   `-- appsettings.json
+|-- MeteorologicalHub.Application
+|   |-- Class1.cs
+|   |-- DTOs
+|   |   `-- InterpolatedRecordDto.cs
+|   |-- Interfaces
+|   |   `-- IInterpolatedRecordService.cs
+|   |-- MeteorologicalHub.Application.csproj
+|   `-- Services
+|       `-- InterpolatedRecordService.cs
+|-- MeteorologicalHub.Domain
+|   |-- Class1.cs
+|   |-- Entities
+|   |   |-- Crop.cs
+|   |   |-- Equipment.cs
+|   |   |-- Farm.cs
+|   |   |-- InterpolatedRecord.cs
+|   |   |-- Measurement.cs
+|   |   |-- RainGauge.cs
+|   |   `-- WeatherStation.cs
+|   |-- Interfaces
+|   |   `-- IInterpolatedRecordRepository.cs
+|   `-- MeteorologicalHub.Domain.csproj
+|-- MeteorologicalHub.Infrastructure
+|   |-- Class1.cs
+|   |-- Configurations
+|   |-- MeteorologicalHub.Infrastructure.csproj
+|   |-- Migrations
+|   |   |-- 20260605153526_CompleteDomainModel.Designer.cs
+|   |   |-- 20260605153526_CompleteDomainModel.cs
+|   |   |-- 20260605185307_InitialCreate.Designer.cs
+|   |   |-- 20260605185307_InitialCreate.cs
+|   |   `-- AppDbContextModelSnapshot.cs
+|   |-- Persistence
+|   |   |-- AppDbContext.cs
+|   |   `-- AppDbContextFactory.cs
+|   `-- Repositories
+|       `-- InterpolatedRecordRepository.cs
+|-- MeteorologicalHub.Tests
+|   |-- MeteorologicalHub.Tests.csproj
+|   `-- UnitTest1.cs
+|-- MeteorologicalHub.sln
+`-- global.json
+

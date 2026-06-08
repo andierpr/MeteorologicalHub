@@ -1,0 +1,15 @@
+D:\MeteorologicalHub\MeteorologicalHub.Application\bin\Debug\net8.0\MeteorologicalHub.Application.deps.json
+D:\MeteorologicalHub\MeteorologicalHub.Application\bin\Debug\net8.0\MeteorologicalHub.Application.dll
+D:\MeteorologicalHub\MeteorologicalHub.Application\bin\Debug\net8.0\MeteorologicalHub.Application.pdb
+D:\MeteorologicalHub\MeteorologicalHub.Application\bin\Debug\net8.0\MeteorologicalHub.Domain.dll
+D:\MeteorologicalHub\MeteorologicalHub.Application\bin\Debug\net8.0\MeteorologicalHub.Domain.pdb
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\MeteorologicalHub.Application.csproj.AssemblyReference.cache
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\MeteorologicalHub.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\MeteorologicalHub.Application.AssemblyInfoInputs.cache
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\MeteorologicalHub.Application.AssemblyInfo.cs
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\MeteorologicalHub.Application.csproj.CoreCompileInputs.cache
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\Meteorol.7CD5E8DF.Up2Date
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\MeteorologicalHub.Application.dll
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\refint\MeteorologicalHub.Application.dll
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\MeteorologicalHub.Application.pdb
+D:\MeteorologicalHub\MeteorologicalHub.Application\obj\Debug\net8.0\ref\MeteorologicalHub.Application.dll

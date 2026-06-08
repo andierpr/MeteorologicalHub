@@ -1,0 +1,6 @@
+@MeteorologicalHub.API_HostAddress = http://localhost:5079
+
+GET {{MeteorologicalHub.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

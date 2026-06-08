@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ouDrOP1lUHiHMgLTZof7OK9x8cVu4YtmbSnDYBHlUlg=",
+  "Source": "MeteorologicalHub.API",
+  "BasePath": "_content/MeteorologicalHub.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

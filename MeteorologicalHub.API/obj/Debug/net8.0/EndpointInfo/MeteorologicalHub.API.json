@@ -1,0 +1,107 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "MeteorologicalHub.API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Health": {
+      "get": {
+        "tags": [
+          "Health"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/interpolated-records": {
+      "get": {
+        "tags": [
+          "InterpolatedRecords"
+        ],
+        "parameters": [
+          {
+            "name": "FarmId",
+            "in": "query",
+            "description": "ID da fazenda (int: 1)",
+            "schema": {
+              "type": "integer",
+              "description": "ID da fazenda (int: 1)",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "CropId",
+            "in": "query",
+            "description": "ID da lavoura (int: 1)",
+            "schema": {
+              "type": "integer",
+              "description": "ID da lavoura (int: 1)",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "DateTime",
+            "in": "query",
+            "description": "Data em UTC (ISO 8601: 2026-06-08T12:00:00Z)",
+            "schema": {
+              "type": "string",
+              "description": "Data em UTC (ISO 8601: 2026-06-08T12:00:00Z)",
+              "format": "date-time"
+            }
+          },
+          {
+            "name": "MaxPoints",
+            "in": "query",
+            "description": "Máximo de pontos retornados (default: 50)",
+            "schema": {
+              "type": "integer",
+              "description": "Máximo de pontos retornados (default: 50)",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v1/interpolated-records/debug/all": {
+      "get": {
+        "tags": [
+          "InterpolatedRecords"
+        ],
+        "parameters": [
+          {
+            "name": "maxPoints",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 100
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { },
+  "tags": [
+    {
+      "name": "Health"
+    },
+    {
+      "name": "InterpolatedRecords"
+    }
+  ]
+}

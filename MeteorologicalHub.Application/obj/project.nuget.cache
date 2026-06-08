@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "hdYyVh7rqvE=",
+  "success": true,
+  "projectFilePath": "D:\\MeteorologicalHub\\MeteorologicalHub.Application\\MeteorologicalHub.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\andie\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512",
+    "C:\\Users\\andie\\.nuget\\packages\\swashbuckle.aspnetcore.annotations\\10.2.1\\swashbuckle.aspnetcore.annotations.10.2.1.nupkg.sha512",
+    "C:\\Users\\andie\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\10.2.1\\swashbuckle.aspnetcore.swagger.10.2.1.nupkg.sha512",
+    "C:\\Users\\andie\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\10.2.1\\swashbuckle.aspnetcore.swaggergen.10.2.1.nupkg.sha512",
+    "C:\\Users\\andie\\.nuget\\packages\\system.text.json\\8.0.5\\system.text.json.8.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

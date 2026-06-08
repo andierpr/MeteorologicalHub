@@ -1,0 +1,11 @@
+D:\MeteorologicalHub\MeteorologicalHub.Domain\bin\Debug\net8.0\MeteorologicalHub.Domain.deps.json
+D:\MeteorologicalHub\MeteorologicalHub.Domain\bin\Debug\net8.0\MeteorologicalHub.Domain.dll
+D:\MeteorologicalHub\MeteorologicalHub.Domain\bin\Debug\net8.0\MeteorologicalHub.Domain.pdb
+D:\MeteorologicalHub\MeteorologicalHub.Domain\obj\Debug\net8.0\MeteorologicalHub.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\MeteorologicalHub\MeteorologicalHub.Domain\obj\Debug\net8.0\MeteorologicalHub.Domain.AssemblyInfoInputs.cache
+D:\MeteorologicalHub\MeteorologicalHub.Domain\obj\Debug\net8.0\MeteorologicalHub.Domain.AssemblyInfo.cs
+D:\MeteorologicalHub\MeteorologicalHub.Domain\obj\Debug\net8.0\MeteorologicalHub.Domain.csproj.CoreCompileInputs.cache
+D:\MeteorologicalHub\MeteorologicalHub.Domain\obj\Debug\net8.0\MeteorologicalHub.Domain.dll
+D:\MeteorologicalHub\MeteorologicalHub.Domain\obj\Debug\net8.0\refint\MeteorologicalHub.Domain.dll
+D:\MeteorologicalHub\MeteorologicalHub.Domain\obj\Debug\net8.0\MeteorologicalHub.Domain.pdb
+D:\MeteorologicalHub\MeteorologicalHub.Domain\obj\Debug\net8.0\ref\MeteorologicalHub.Domain.dll
